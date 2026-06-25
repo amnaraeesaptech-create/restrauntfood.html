@@ -60,3 +60,59 @@ ol {
 li {
     margin: 10px 0;
 }
+.dark {
+    background-color: #222;
+    color: white;
+}
+
+.dark table {
+    background-color: #333;
+    color: white;
+}
+.hidden {
+    display: none;
+}
+.dark {
+    background-color: #222;
+    color: white;
+}
+
+.dark table {
+    background-color: #333;
+    color: white;
+}
+
+.dark th {
+    background-color: #111;
+    color: white;
+}
+
+.dark td {
+    border: 1px solid #555;
+    color: white;
+}
+
+.dark tr:nth-child(even) {
+    background-color: #444;
+}
+
+.dark tr:hover {
+    background-color: #555;
+}
+
+.dark ol {
+    background-color: #333;
+    color: white;
+}
+
+.dark i {
+    color: #ffb347;
+}footer {
+    background-color: #d35400;
+    color: white;
+    text-align: center;
+    padding: 1px;
+    margin-top: 20px;
+    border-radius: 10px;
+    
+}
